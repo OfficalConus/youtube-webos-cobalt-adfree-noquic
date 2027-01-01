@@ -7,7 +7,7 @@
   "version": "2.9.1",
   "vendor": "RF1705",
   "type": "native",
-  "main": "cobalt",
+  "main": "start.sh",
   "title": "YouTube",
   "icon": "icon.png",
   "mediumLargeIcon": "mediumLargeIcon.png",
